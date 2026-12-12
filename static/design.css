@@ -1268,3 +1268,35 @@ body.quiz-page,
     cursor: not-allowed;
     transform: none;
 }
+
+/* =========================================
+   GLOWING CLICK EFFECT - FOOTER BUTTONS
+========================================= */
+
+.home-link {
+    transition: all 0.25s ease;
+    position: relative;
+}
+
+/* Glowing effect when clicked */
+
+.home-link:active {
+    transform: scale(0.94);
+
+    background-color: #91ff24;
+
+    color: #051b42;
+
+    box-shadow:
+        0 0 10px #91ff24,
+        0 0 20px #91ff24,
+        0 0 35px #91ff24,
+        0 0 50px #FAFFAD;
+}
+
+/* Keyboard focus effect */
+
+.home-link:focus-visible {
+    outline: 3px solid #FAFFAD;
+    outline-offset: 5px;
+}
